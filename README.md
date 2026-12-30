@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SwissTrail
+_Status du projet -> actif (décembre 2026)_
 
-## Getting Started
+## Le développeur
+Je m'appelle Matias et j'ai décidé de me lancer dans ce projet durant mon temps libre.
+SwissTrail est mon premier projet concret personnel.
 
-First, run the development server:
+Ayant débuté mon apprentissage (en Suisse) en informaticien en développement d'application (CFC) il y a quelques temps, ce projet est pour moi une chance de mettre en pratique mes connaissances.
+En parallèle à la formation, je fais souvent de la course à pied - ou du trail - d'où l'idée du projet...
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## But du projet
+SwissTrail est une plateforme (application web) pour les amateurs/passionnées de course à pied qui voudraient découvrir de nouveaux parcours ou façon de pratiquer ce sport.
+Un des objectifs principales est de **faciliter la recherche de parcours et d'événements de [trail](https://fr.wikipedia.org/wiki/Trail_(course_%C3%A0_pied)) à travers la Suisse.** C'est globalement une centralisation de plusieurs sources dans un seul endroit.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Fonctionnement de l'app
 
-## Learn More
+#### Frontend
+L'application web est développée avec la [librairie React](https://fr.react.dev/) et le [framework Next.js](https://nextjs.org/).
+Style : fichiers CSS (variables CSS)
 
-To learn more about Next.js, take a look at the following resources:
+#### Backend
+Java ?
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+#### Base de donnée
+[MySQL](https://www.mysql.com/fr/)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Roadmap
+**D'ici fin février**
+1. Accueil - Page d'introduction, fait découvrir l'application
+2. Evenements - Affichage d'un grand choix de course/événement de Trail en Suisse & Intégration d'un système de filtrage (taille de l'événement, emplacement, date, lien vers le site de l'annonceur, etc)
+3. A propos de SwissTrail - explication du projet et des implémentations futurs, lien de contact (github) -> si souhait de collaborer
 
-## Deploy on Vercel
+**A l'avenir - pas de date**
+- Ajout de nouvelles pages:
+    - Parcours - Choix de différents types de parcours et informations importantes (tracé avec le lien du fichier .gpx, système de filtrages - même logique que les événements, etc)
+    - Contact
+    - Compte - si possible
+    - Liste de favoris
+- Ajout d'un système de login pour sauvegarder ces parcours ou événements favoris
+- Boite mail et annonces sur les nouveautés
+- Collaboration avec des organisations de trail ?
+- ...
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Plus d'infos ?
+Allez jetez un coup d'oeil au wiki du projet.
+
+
+## Versioning
+
+##### Gitflow
+Le développement se fait uniquement sur des branches spécifiques (feature) et c'est pour cela que _je vous recommande fortement d'installer l'extension [git flow next](https://git-flow.sh/)_ pour faciliter les commandes git.
+
+##### Norme des commit
+Les [conventionnal commits](https://www.conventionalcommits.org/en/v1.0.0/) doivent être appliquer.
+
+## Collaboration
+Si vous êtes intéressé par le projet et que vous souhaitez en faire parti -> écrivez-moi par email: matias.glassey@gmail.com, je serai ravi de vous répondre !
